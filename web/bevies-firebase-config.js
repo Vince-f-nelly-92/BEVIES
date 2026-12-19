@@ -1,0 +1,1 @@
+self.BEVIES_FIREBASE_CONFIG = {"appId":"1:417068576289:web:5589b4a3ff64b0ca657d60","messagingSenderId":"417068576289","projectId":"bevies-ecc64","storageBucket":"bevies-ecc64.firebasestorage.app","apiKey":"AIzaSyD5x5jsry4lp3LqkNJafh_8FoXYZq1hTTs","authDomain":"bevies-ecc64.firebaseapp.com"};

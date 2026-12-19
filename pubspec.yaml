@@ -1,0 +1,39 @@
+
+name: bevies
+description: "BEVIES - Notre aventure en famille"
+publish_to: 'none'
+
+version: 0.4.0+4
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.9
+
+  # Firebase
+  firebase_core: ^5.2.0
+  firebase_auth: ^7.1.0
+  cloud_firestore: ^7.2.0
+
+  # Importation des avatars
+  file_picker: 10.3.8
+  firebase_messaging: ^17.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/toy/
+    - assets/toy/icons/
+    - assets/toy/buttons/
+    - assets/toy/decor/

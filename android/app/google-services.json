@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "417068576289",
+    "project_id": "bevies-ecc64",
+    "storage_bucket": "bevies-ecc64.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:417068576289:android:35c6d5559797ee01657d60",
+        "android_client_info": {
+          "package_name": "com.example.bevies"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBamRaR1bh3vwJw83gQwWkQDrBX8KBZ-Ho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
